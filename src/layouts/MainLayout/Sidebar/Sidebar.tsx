@@ -72,9 +72,22 @@ const Sidebar: React.FC<SidebarProps> = ({ open, onClose }) => {
 
             {/* Desktop drawer */}
             <Drawer
+                variant='permanent'
+                sx={{
+                    display: { xs: 'none', sm: 'block' },
+                    width: drawerWidth,
+                    flexShrink: 0,
+                    '& .MultiDrawer-paper': {
+                        width: drawerWidth,
+                        boxSizing: 'border-box'
+                    },
+                }}
+                open
             >
-
+                {drawer}
             </Drawer>
         </>
     )
 }
+
+export default Sidebar;
