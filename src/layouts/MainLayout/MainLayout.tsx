@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { ReactNode } from "react";
 import { Box, Toolbar } from '@mui/material';
 import Sidebar from './Sidebar/Sidebar';
+import Header from './Header/Header';
 
 interface LayoutProps {
     children: ReactNode
@@ -17,7 +18,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     return (
         <Box
             sx={{ display: 'flex' }}>
-            {/* <Header onMenuClick={handleDrawerToggle}></Header> */}
+            <Header onMenuClick={handleDrawerToggle}></Header>
             <Sidebar open={mobileOpen} onClose={handleDrawerToggle}></Sidebar>
 
             <Box

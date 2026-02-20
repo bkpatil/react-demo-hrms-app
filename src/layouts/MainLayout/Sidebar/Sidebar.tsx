@@ -10,11 +10,15 @@ import {
     Divider,
     Box
 } from '@mui/material';
-import DashboardIcon from '@mui/icons-material/Dashboard';
-import PersonIcon from '@mui/icons-material/Person';
-import SettingsIcon from '@mui/icons-material/Settings';
-import AssessmentIcon from '@mui/icons-material/Assessment';
-
+import GridViewOutlinedIcon from '@mui/icons-material/GridViewOutlined';
+import GroupsOutlinedIcon from '@mui/icons-material/GroupsOutlined';
+import FormatListBulletedOutlinedIcon from '@mui/icons-material/FormatListBulletedOutlined';
+import HolidayVillageOutlinedIcon from '@mui/icons-material/HolidayVillageOutlined';
+import PaidOutlinedIcon from '@mui/icons-material/PaidOutlined';
+import RoomServiceOutlinedIcon from '@mui/icons-material/RoomServiceOutlined';
+import SendOutlinedIcon from '@mui/icons-material/SendOutlined';
+import NotificationsOutlinedIcon from '@mui/icons-material/NotificationsOutlined';
+import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 interface SidebarProps {
     open: boolean;
     onClose: () => void;
@@ -24,15 +28,15 @@ const drawerWidth = 240;
 
 const Sidebar: React.FC<SidebarProps> = ({ open, onClose }) => {
     const menuItems = [
-        { text: 'Dahboard', icon: <DashboardIcon />, link: '/dashboard' },
-        { text: 'Employees', icon: <DashboardIcon />, link: '/employees' },
-        { text: 'Attendance', icon: <DashboardIcon />, link: '/attendance' },
-        { text: 'Leave', icon: <DashboardIcon />, link: '/leave' },
-        { text: 'Payroll', icon: <DashboardIcon />, link: '/payroll' },
-        { text: 'Recruitment', icon: <DashboardIcon />, link: '/recruitment' },
-        { text: 'Chat', icon: <DashboardIcon />, link: '/chat' },
-        { text: 'Notifications', icon: <DashboardIcon />, link: '/notifications' },
-        { text: 'Settings', icon: <DashboardIcon />, link: '/settings' },
+        { text: 'Dahboard', icon: <GridViewOutlinedIcon />, link: '/dashboard' },
+        { text: 'Employees', icon: <GroupsOutlinedIcon />, link: '/employees' },
+        { text: 'Attendance', icon: <FormatListBulletedOutlinedIcon />, link: '/attendance' },
+        { text: 'Leave', icon: <HolidayVillageOutlinedIcon />, link: '/leave' },
+        { text: 'Payroll', icon: <PaidOutlinedIcon />, link: '/payroll' },
+        { text: 'Recruitment', icon: <RoomServiceOutlinedIcon />, link: '/recruitment' },
+        { text: 'Chat', icon: <SendOutlinedIcon />, link: '/chat' },
+        { text: 'Notifications', icon: <NotificationsOutlinedIcon />, link: '/notifications' },
+        { text: 'Settings', icon: <SettingsOutlinedIcon />, link: '/settings' },
     ];
 
     const drawer = (
